@@ -189,5 +189,8 @@ Run the test suite using Python's built-in `unittest`:
 
 ---
 
+## Author
+- **Marzuna M A
+
 ## 📜 License
 This project is licensed under the MIT License.
